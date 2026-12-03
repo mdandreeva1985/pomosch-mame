@@ -34,6 +34,10 @@ section{padding-block:clamp(36px,6vw,72px)}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 .btn{display:inline-block;background:var(--coral);color:var(--coral-ink);font:900 1rem var(--f-body);border:2px solid var(--coral);cursor:pointer;text-decoration:none;padding:13px 26px;border-radius:999px;box-shadow:0 6px 0 #C94E37}
 .btn.ghost{background:transparent;color:var(--coral);box-shadow:none}
+.btn.buy{background:linear-gradient(135deg,#2F9C94,#4DB8A8);border-color:#2F9C94;color:#fff;box-shadow:0 6px 0 #1E746E;font-size:1.1rem;padding:14px 34px}
+.bundle .btn.buy{background:#F6C445;border-color:#F6C445;color:#3A2A00;box-shadow:0 6px 0 #C79A1E}
+.btns.mid{justify-content:center;margin-top:30px}
+.card .btn.buy{text-align:center}
 .btn:focus-visible,a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
 @media (prefers-reduced-motion:no-preference){.btn{transition:transform .15s}.btn:hover{transform:translateY(-2px)}}
 .doodle{position:absolute;z-index:1;pointer-events:none}
@@ -141,7 +145,7 @@ dialog::backdrop{background:#2b1a2ecc}
   <div>
    <h1>Вместе с ребёнком вы создаёте книжку, где он <span class="hl">главный герой</span></h1>
    <p class="lead">Отправьте файл в чат с ИИ, расскажите про ребёнка и придумайте сюжет вместе с ним. Получится PDF-сказка с картинками.</p>
-   <div class="btns"><a class="btn buy" href="https://payform.ru/rmdaONr/" target="_blank" rel="noopener">Купить ИИ-ассистента по сказкам, 990 ₽</a><a class="btn ghost" href="#examples">Смотреть примеры</a></div>
+   <div class="btns"><a class="btn buy" href="https://payform.ru/rmdaONr/" target="_blank" rel="noopener">Купить за 990 ₽</a></div>
   </div>
   <img class="heroart" src="art/dragon.webp" alt="">
  </div>
@@ -152,16 +156,16 @@ dialog::backdrop{background:#2b1a2ecc}
  <h2>Примеры</h2><p class="sub">Листайте: так выглядит готовый результат. Нажмите на страницу, чтобы открыть крупнее.</p>
  <div class="tabs" id="ex-tabs"></div>
  <div class="car"><button class="arr l" id="ex-prev" aria-label="Назад">‹</button><div class="track" id="track"></div><button class="arr r" id="ex-next" aria-label="Вперёд">›</button></div>
- <div class="btns"><a class="btn buy" href="https://payform.ru/rmdaONr/" target="_blank" rel="noopener">Купить ИИ-ассистента по сказкам, 990 ₽</a></div>
+
 </section>
-<section><div class="eyebrow">Знакомо?</div><h2 style="margin-top:8px">Что говорят мамы</h2><div class="quotes"><div class="quote">«Если я ещё раз прочитаю эту книжку, я взвою».</div><div class="quote">«Опять мультики. Хочется своего, но сил придумывать нет».</div><div class="quote">«Не знаю, как объяснить про садик или страх темноты. Он меня не слышит».</div><div class="quote">«Вот бы увидеть его глаза, когда он узнает себя в книжке».</div></div><div class="btns"><a class="btn buy" href="https://payform.ru/rmdaONr/" target="_blank" rel="noopener">Купить ИИ-ассистента по сказкам, 990 ₽</a></div></section>
+<section><div class="eyebrow">Знакомо?</div><h2 style="margin-top:8px">Что говорят мамы</h2><div class="quotes"><div class="quote">«Если я ещё раз прочитаю эту книжку, я взвою».</div><div class="quote">«Опять мультики. Хочется своего, но сил придумывать нет».</div><div class="quote">«Не знаю, как объяснить про садик или страх темноты. Он меня не слышит».</div><div class="quote">«Вот бы увидеть его глаза, когда он узнает себя в книжке».</div></div></section>
 </main>
 
 <div class="full alt"><div class="wrap"><section>
  <h2>Как это работает</h2>
  <p class="sub">Вы получаете ИИ-ассистента вместе с обучением: инструкция покажет, как им пользоваться. Отправляете файл в чат с ИИ и отвечаете на вопросы. Придумывать запросы не нужно.</p>
  <ol class="steps"><li><span>Отправляете файл в чат</span></li><li><span>Вместе с ребёнком отвечаете на вопросы: кто герой, куда отправляемся, в каком стиле, берём ли с собой маму, папу или питомца</span></li><li><span>Смотрите картинки с текстом и решаете, что поправить</span></li><li><span>Получаете PDF</span></li></ol>
- <div class="btns"><a class="btn buy" href="https://payform.ru/rmdaONr/" target="_blank" rel="noopener">Купить ИИ-ассистента по сказкам, 990 ₽</a></div>
+ <div class="btns mid"><a class="btn buy" href="https://payform.ru/rmdaONr/" target="_blank" rel="noopener">Купить за 990 ₽</a></div>
 </section></div></div>
 
 <main class="wrap">
@@ -183,7 +187,7 @@ dialog::backdrop{background:#2b1a2ecc}
 <section>
  <div class="gift">
   <div class="fanbox giftbox" style="--h:#F2B84B"><img src="art/hugging.webp" alt=""></div>
-  <div><div class="eyebrow">В подарок</div><h2 style="margin-top:6px">Подарок, которого нет в магазине</h2><p class="sub">Сказка про малыша вашей подруги, сестры или племянника. Достаточно рассказать, какой он.</p><div class="btns"><a class="btn buy" href="https://payform.ru/rmdaONr/" target="_blank" rel="noopener">Купить ИИ-ассистента по сказкам, 990 ₽</a></div></div>
+  <div><div class="eyebrow">В подарок</div><h2 style="margin-top:6px">Подарок, которого нет в магазине</h2><p class="sub">Сказка про малыша вашей подруги, сестры или племянника. Достаточно рассказать, какой он.</p></div>
  </div>
 </section>
 
